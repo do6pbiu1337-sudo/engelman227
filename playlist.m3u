@@ -20,7 +20,7 @@ https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd
 #EXTINF:-1 tvg-id="A1.ru" tvg-name="A1" tvg-logo="https://i.imgur.com/2pAHdAi.png" group-title="Музыка",A1
 http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru" tvg-name="Bridge TV" tvg-logo="https://i.imgur.com/qYObfrG.png" group-title="Музыка",Bridge TV
-http://178.134.1.158:8081/BRIDGE/index.m3u8
+http://58.147.140.106:8000/play/a0hw/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru" tvg-name="Bridge Classic" tvg-logo="https://i.imgur.com/JJTQq81.png" group-title="Музыка",Bridge TV Classic
 http://31.148.48.15/Bridge_TV_Classic/index.m3u8
 #EXTINF:-1 tvg-id="FONMusic.ru" tvg-name="FON Music" tvg-logo="https://i.imgur.com/tXABQDE.png" group-title="Музыка",FON Music
@@ -50,7 +50,7 @@ http://catchup.videoline.ru/cinema/playlist.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru" tvg-name="Дом Кино" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png/960px-%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_%D0%94%D0%BE%D0%BC_%D0%9A%D0%B8%D0%BD%D0%BE.png" group-title="Кино и сериалы",Дом кино
 http://88.212.15.50/live/test_dom_kino/playlist.m3u8
 #EXTINF:-1 tvg-id="IndiyskoyeKino.ru" tvg-name="Индийское Кино" tvg-logo="https://i.imgur.com/LL8GyCh.png" group-title="Кино и сериалы",Индийское кино
-http://188.113.190.12/329/index.m3u8
+http://185.121.1.163:8083/IndiyskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru" tvg-name="Киномикс" tvg-logo="https://i.imgur.com/D4q2XUT.png" group-title="Кино и сериалы",Киномикс
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinoseriya.ru" tvg-name="Киносерия" tvg-logo="https://i.imgur.com/iao7zLZ.png" group-title="Кино и сериалы",Киносерия
